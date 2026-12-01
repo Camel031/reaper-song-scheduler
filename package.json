@@ -1,0 +1,12 @@
+{
+  "name": "reaper-song-scheduler",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "fengari tests/run.lua",
+    "test:converter": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/run_excel_manifest_tests.ps1"
+  },
+  "devDependencies": {
+    "fengari-node-cli": "^0.1.0"
+  }
+}
