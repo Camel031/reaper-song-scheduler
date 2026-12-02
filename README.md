@@ -60,7 +60,10 @@ Worktrack folders are matched to performances by their `1-1.` / `2-3.` prefix, a
 4. Click Rebuild all, or Append new rows if only new songs were added at the end of the list.
 5. Check the result in REAPER and save the project yourself.
 
-Rebuild all removes every media item on `SONG` and the markers the script created, then lays out the whole list from 00:00:00. Append new rows only works when the songs already in the project are an unchanged prefix of the current list; any edit, reorder or status change earlier in the list needs a rebuild.
+Rebuild all removes every media item on `SONG` and the markers the script created, then lays out the whole list from 00:00:00.
+
+![The SONG track after Rebuild all on the sample list: one 10-minute slot per song, song markers (S01, S02+S03) colored by act, and a MISSING marker holding an empty slot](docs/images/timeline.png)
+ Append new rows only works when the songs already in the project are an unchanged prefix of the current list; any edit, reorder or status change earlier in the list needs a rebuild.
 
 ## Scheduling rules
 
